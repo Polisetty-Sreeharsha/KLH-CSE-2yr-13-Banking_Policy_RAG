@@ -22,3 +22,11 @@ documents/raw/*
 documents/processed/*
 !documents/raw/.gitkeep
 !documents/processed/.gitkeep
+
+# Local vector database
+backend/chroma_db/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
